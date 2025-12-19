@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "587234361820",
+    "project_id": "medacite",
+    "storage_bucket": "medacite.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:587234361820:android:735122f0f26edf6d57cf19",
+        "android_client_info": {
+          "package_name": "com.example.mediacite"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDDaVO5GiYNB_BYU-R70WLVyI1f9CQp1VU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
